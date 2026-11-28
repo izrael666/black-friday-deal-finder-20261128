@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals, Checked 27–28 Nov 2026</title>
+<meta name="description" content="32 real Black Friday deals from Amazon, Best Buy, Target and Walmart. Every price checked on the store page or in a deals roundup that names the store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23f5b301'/%3E%3C/svg%3E">
+<script type="module" src="data.js"></script>
+<script type="module" src="views.js"></script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <h1><a href="#/"><span class="beacon" aria-hidden="true"></span>Bargain Beacon</a></h1>
+    <p class="tag">Real Black Friday deals, checked by hand — not scraped, not guessed.</p>
+    <p><span class="checked-line">All prices checked 27–28 Nov 2026</span></p>
+  </div>
+</header>
+
+<section class="stats" aria-label="Deal summary">
+  <div class="wrap" id="stats"></div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="wrap">
+    <input class="search" id="search" type="search" placeholder="Search deals — try “AirPods”, “TV”, “LEGO”…" aria-label="Search deals">
+    <select id="store" aria-label="Filter by store">
+      <option value="">All stores</option>
+      <option>Amazon</option>
+      <option>Best Buy</option>
+      <option>Target</option>
+      <option>Walmart</option>
+    </select>
+    <select id="minoff" aria-label="Filter by discount">
+      <option value="0">Any discount</option>
+      <option value="15">15% off or more</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="off">Biggest discount first</option>
+      <option value="saved">Biggest saving first</option>
+      <option value="low">Lowest price first</option>
+      <option value="high">Highest price first</option>
+      <option value="az">Name A–Z</option>
+    </select>
+    <div class="pills" id="pills" role="group" aria-label="Filter by category"></div>
+    <span class="result-count" id="count"></span>
+  </div>
+</section>
+
+<main class="wrap">
+  <div id="view"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p><b>How every deal was checked.</b> Each price was read on 27 or 28 Nov 2026 on the store's own product page (Best Buy, Target) or in a deals roundup that names the store (The Shortcut, FreebieShark). The card says which. The discount is computed from the two prices the store showed — if they don't add up, the deal isn't listed.</p>
+    <p><b>Is it really a deal?</b> Every card carries a verdict: Deep cut (50% off or more), Strong deal (30–49%), Good deal (15–29%) or Routine sale (under 15% — buy only if you were buying it anyway). A big percentage off an inflated “usual” price still earns a careful note, not a celebration.</p>
+    <p>Prices change fast on Black Friday — always check the store page before you buy. Links go straight to the store; this site takes no commission and shows no ads.</p>
+  </div>
+</footer>
+</body>
+</html>
