@@ -1,8 +1,8 @@
 # Bargain Beacon — Black Friday Deal Finder
 
 [![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
-[![rank](https://make.fun/badge/black-friday-deal-finder-01/israel666/black-friday-deal-finder-20261128/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
-[![reward](https://make.fun/badge/black-friday-deal-finder-01/israel666/black-friday-deal-finder-20261128/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/izrael666/black-friday-deal-finder-20261128/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/izrael666/black-friday-deal-finder-20261128/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Bargain Beacon lists 32 real Black Friday deals from Amazon, Best Buy,
 Target and Walmart — each with its store link, sale price, usual price,
